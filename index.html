@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Léo MAMADY-THIBAUD — Étudiant BUT MMI, développeur et créatif.">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>LMT.</title>
+</head>
+
+<body>
+
+    <!--HEADER-->
+    <header>
+        <span class="nav-logo">LMT<span class="accent">.</span></span>
+
+        <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="nav">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#presentation">À propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="docs/cv mamady thibaud leo.pdf" class="btn-cv" target="_blank">Mon CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--HERO-->
+    <section id="accueil">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tag">Étudiant BUT MMI · Promo 2025</p>
+            <h1>MAMADY-THIBAUD<br>Léo</h1>
+            <p class="hero-sub">
+                Je crée des expériences web où <strong>technique</strong>
+                et <strong>esthétique</strong> ne font qu'un.
+            </p>
+            <a href="#presentation" class="hero-cta">Découvrez</a>
+        </div>
+    </section>
+
+    <!--A PROPOS-->
+    <section id="presentation">
+        <div class="section-label">⠼⠚⠁⠤⠀⠁⠀⠏⠗⠕⠏⠕⠎</div>
+        <h2>Créer<br>et résoudre<br>des problèmes.</h2>
+        <div class="about-text">
+            <p>
+                Étudiant en première année de BUT Métiers du Multimédia et de l'Internet,
+                je me forme au développement web, design graphique et à la communication digitale.
+            </p>
+            <p>
+                Ce qui me motive c'est de découvrir comment transformer une idée en quelque chose
+                de concret et de fonctionnel. Que ce soit coder une interface ou concevoir une 
+                identité visuelle, j'aborde chaque projet avec la même rigueur.
+            </p>
+        </div>
+    </section>
+
+    <!--PROJETS-->
+    <section id="projets">
+        <div class="section-label">⠼⠚⠃⠤⠀⠏⠗⠕⠚⠑⠞⠎</div>
+        <h2>Ce que je construis</h2>
+        <div class="projects-grid">
+
+            <article class="project-card coming-soon reveal">
+                <div class="project-meta">
+                    <span class="project-tag">À venir</span>
+                </div>
+                <h3>Prochain projet</h3>
+                <p>Projet est en cours de développement (jeu vidéo)...</p>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-meta">
+                    <span class="project-tag">Web · Design</span>
+                    <span class="project-year">2026</span>
+                </div>
+                <h3>Portfolio personnel</h3>
+                <p>Ce site que vous consultez en ce moment. Conçu entièrement from scratch :
+                    une intégration HTML/CSS responsive, un peu d'animation en JavaScript et
+                    un fond ASCII art.
+                </p>
+                <div class="project-stack">
+                    <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+                <a href="#accueil" class="project-link">Voir le projet →</a>
+
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-meta">
+                    <span class="project-tag">Full-stack</span>
+                    <span class="project-year">2026</span>
+                </div>
+                <h3>VOLCANINHO</h3>
+                <p>Application web PHP/MySQL avec authentification, CRUD complet et interface
+                    responsive. VOLCANINHO comprend une partie admin sécurisée, une partie upload
+                    photo, une gestion de données avec ajout, modification et suppression de données.
+                    Réalisée dans le cadre des cours de développement back-end.
+                </p>
+                <div class="project-stack">
+                    <span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span>
+                </div>
+                <a href="http://sae203.mmi25g15.mmi-troyes.fr/" target="_blank" class="project-link">Voir le projet →</a>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-meta">
+                    <span class="project-tag">Full-stack</span>
+                    <span class="project-year">2026</span>
+                </div>
+                <h3>BERSERK</h3>
+                <p>Site web réalisé principalement sous PHP/JS. BERSERK  possède un caroussel infini, une page 
+                    redirigeant vers le site personnel de mes autres collègues. Mode sombre/clair disponible.
+                </p>
+                <div class="project-stack">
+                    <span>PHP</span><span>JS</span><span>HTML</span><span>CSS</span>
+                </div>
+                <a href="http://sae105.mmi25g15.mmi-troyes.fr/" target="_blank" class="project-link">Voir le projet →</a>
+            </article>
+
+
+            <article class="project-card reveal">
+                <div class="project-meta">
+                    <span class="project-tag">Identité visuelle</span>
+                    <span class="project-year">2025</span>
+                </div>
+                <h3>Projet graphique MMI</h3>
+                <p>Création d'une identité visuelle complète : logo, charte graphique et déclinaisons digitales.</p>
+                <div class="project-stack">
+                    <span>Illustrator</span><span>Photoshop</span>
+                </div>
+                <a href="docs/WS103_Livrable02_GH_MAMADY-THIBAUD_Léo.pdf" target="_blank" class="project-link">Voir le projet →</a>
+            </article>
+        </div>
+    </section>
+
+    <!--COMPÉTENCES-->
+    <section id="competences">
+        <div class="section-label">⠼⠚⠉⠤⠀⠉⠕⠍⠏⠑⠞⠑⠝⠉⠑⠎</div>
+        <h2>Mes compétences</h2>
+        <div class="stack-grid">
+
+            <article class="stack-card reveal">
+                <div class="card-top">
+                    <span class="card-icon">&lt;/&gt;</span>
+                    <h3>Front-end</h3>
+                </div>
+                <div class="tags-container">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Responsive Design</span>
+                </div>
+            </article>
+
+            <article class="stack-card reveal">
+                <div class="card-top">
+                    <span class="card-icon">{ }</span>
+                    <h3>Back-end</h3>
+                </div>
+                <div class="tags-container">
+                    <span class="tag">PHP</span>
+                    <span class="tag">MySQL</span>
+                </div>
+            </article>
+
+            <article class="stack-card reveal">
+                <div class="card-top">
+                    <span class="card-icon">✦</span>
+                    <h3>Design & Outils</h3>
+                </div>
+                <div class="tags-container">
+                    <span class="tag">Photoshop</span>
+                    <span class="tag">Illustrator</span>
+                    <span class="tag">Premiere Pro</span>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="soft-skills">
+            <h3>SOFT SKILLS</h3>
+            <div class="soft-grid">
+                <div class="soft-item reveal"><span class="soft-icon">◎</span><span>Curiosité</span></div>
+                <div class="soft-item reveal"><span class="soft-icon">◎</span><span>Travail en équipe</span></div>
+                <div class="soft-item reveal"><span class="soft-icon">◎</span><span>Autonomie</span></div>
+                <div class="soft-item reveal"><span class="soft-icon">◎</span><span>Adaptabilité</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!--CONTACT-->
+    <section id="contact">
+        <div class="section-label">⠼⠚⠙⠤⠀⠉⠕⠝⠞⠁⠉⠞</div>
+        <div class="contact-inner">
+            <h2>Travaillons<br>ensemble<span class="accent">.</span></h2>
+            <p class="contact-sub">
+                Disponible pour des projets freelance, un stage ou simplement pour échanger sur le web et le design.
+            </p>
+            <a href="mailto:leomamady0@gmail.com" class="btn-contact-gmail">Envoyer un message</a>
+        </div>
+    </section>
+
+    <!--FOOTER-->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 — Léo MAMADY-THIBAUD</p>
+            <ul class="share">
+                <li>
+                    <a href="https://www.linkedin.com/in/leo-mamady-thibaud" target="_blank" aria-label="LinkedIn">
+                        <img src="img/svg/linkedin.svg" alt="LinkedIn">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/tahina-ctrl" target="_blank" aria-label="GitHub">
+                        <img src="img/svg/github.svg" alt="GitHub">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+    <button id="backToTop" title="Retour en haut">↑</button>
+
+    <!-- Bibliothèque Lenis pour le défilement fluide global -->
+    <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+
+    <script>
+        /* INITIALISATION LENIS (Scroll fluide avec inertie) */
+        const lenis = new Lenis();
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        /* REDIRECTIONS D'ANCRES AVEC LENIS */
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                lenis.scrollTo(this.getAttribute('href'));
+            });
+        });
+
+        /*BACK TO TOP*/
+        const backToTop = document.getElementById("backToTop");
+        window.addEventListener('scroll', () => {
+            backToTop.style.display = window.scrollY > 300 ? "flex" : "none";
+        }, { passive: true });
+        backToTop.onclick = () => lenis.scrollTo(0);
+
+        /*HAMBURGER*/
+        const hamburger = document.getElementById("hamburger");
+        const nav = document.getElementById("nav");
+        hamburger.addEventListener("click", () => {
+            const isOpen = nav.classList.toggle("open");
+            hamburger.classList.toggle("open", isOpen);
+            hamburger.setAttribute("aria-expanded", isOpen);
+        });
+        nav.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                nav.classList.remove("open");
+                hamburger.classList.remove("open");
+                hamburger.setAttribute("aria-expanded", "false");
+            });
+        });
+
+        /*SCROLL REVEAL*/
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add("visible");
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+        /*EFFET RÉTRÉCISSEMENT HERO*/
+        const heroContent = document.querySelector(".hero-content");
+        window.addEventListener("scroll", () => {
+            const scrollY = window.scrollY;
+            if (scrollY <= window.innerHeight) {
+                // Calcule de la réduction (jusqu'à 60% de sa taille initiale) et de l'opacité
+                const scale = Math.max(0.6, 1 - (scrollY / 800));
+                const opacity = Math.max(0, 1 - (scrollY / 600));
+                
+                heroContent.style.transform = `scale(${scale})`;
+                heroContent.style.opacity = opacity;
+            }
+        }, { passive: true });
+    </script>
+
+</body>
+</html>
